@@ -1,0 +1,17 @@
+PERSONA 1:
+- Name: Emily Turner
+- Age: 23
+- Profession: Graduate student in Computer Science, part of a hybrid study program at university level due to her time spent away from home for studies and research projects abroad.
+- Goals: Seeking efficient tools that integrate with various cloud services like Google Drive, Microsoft OneDrive, etc., specifically designed for academic collaboration within diverse courses such as artificial intelligence or data analytics; wants personalized learning paths optimized by AI to match her study patterns across time zones and university schedules.
+- Pain Points: Struggles with disjointed workflow caused by the use of multiple platforms without seamless integration, leading to inefficiency during group projects that require real-time collaboration; frustrated when tools do not offer customizable features for diverse coursework demands and deadlines.
+- Preferred Channels: Primarily uses LinkedIn for industry networking but engages with educational technology platforms on Twitter due to the active academic tech community, visits YouTube channels of influential educators in her field twice a week; prefers receiving targeted emails that inform about new productivity tools and updates relevant specifically to university students.
+- Buying Triggers: Seeks out products when presented with clear evidence through LinkedIn recommendations or Twitter mentions from peers on how the tool has enhanced their study patterns, efficiency in collaborative work; is willing to purchase after experiencing a live demo that showcases AI's personalization features and robust integration capabilities.
+
+PERSONA 2:
+- Name: Rajiv Chaudhary
+- Age: 25
+- Profession: Undergraduate student, double major in Engineering (Mechanical) and Environmental Science at university; part of a study group for an international cooperative project on sustainable energy solutions with peers from different time zones.
+- Goals: Wishes to find tools that allow not just document sharing across various cloud services but also offer real-time collaborative platforms tailored specifically towards academic projects involving teams spread globally; requires AI assistance in managing study schedules and deadlines aligned with his university’s flexible semester calendar due to part-time work commitments.
+- Pain Points: Frustrated by the lack of seamless cross-platform integration when collaborating on international projects, leading to time zone conflicts; dissatisfied with generic AI personalization strategies that do not consider his complex schedule and diverse academic demands in mechanical engineering versus environmental science courses.
+- Preferred Channels: Engages frequently via Reddit for tech discussions within academia but often turns towards TikTok to discover the latest edutainment content; checks email daily from university’s marketing department with updates on tools that might fit his needs, especially those offering robust AI features and real-time collaboration.
+- Buying Triggers: Likely to invest in a new tool after seeing success stories within Reddit communities or through TikTok influencers who demonstrate how the product has revolutionized their academic workflow; purchases when offered an extended free trial with promised integration capabilities for various cloud services and enhanced AI personalization.

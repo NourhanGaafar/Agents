@@ -1,0 +1,9 @@
+Competitors: [StayFocusd, Trello, Notion]
+
+Market Trends: - AI-driven personalized learning paths are becoming significant.  
+
+                        2-3 Current Market trends for student productivity apps include seamless integration with cloud storage services like Google Drive and increased demand for customization features aligned with academic study patterns, such as those catering to remote or hybrid education models influenced by the recent pandemic events. 
+
+Market Size: The market size is projected to grow annually by 6.5% over the next five years; it's estimated that this segment could reach $3 billion USD globally by 2curate their information management tools, suggesting a robust and expanding user base of university students increasingly using technology for academic purposes (Projected growth: The market size is expected to grow annually by 6.5% over the next five years).
+
+Recent News: - Notion announces new features targeting university students for enhanced collaboration as per TechCrunch on March 15, 2023; and a study finds Trello's AI-driven features boost efficiency by up to 30% among university students according to AP News dated March 21, 2023.
