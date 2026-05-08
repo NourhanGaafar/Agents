@@ -6,18 +6,25 @@ from agents.content import build_content
 from agents.strategist import build_strategist
 
 
-def research_task(company_input: str) -> Task:
+def research_task(company_input: str, scraped_context: str = "") -> Task:
     researcher = build_researcher()
+
+    context_block = (
+        f"\n\nWEB RESEARCH (pre-scraped and summarized):\n{scraped_context}\n"
+        if scraped_context
+        else ""
+    )
 
     description = f"""
 Research this product/company: {company_input}
-
-Use the web_search tool to find:
+{context_block}
+Based on the web research above, extract and organize:
 1. Top 3 competitors (names only)
 2. 2-3 current market trends
 3. Market size or growth signals (numbers if available)
 4. 1-2 recent news items (headline + date if possible)
 
+The web search results have been pre-summarized for clarity.
 Be brief. Use bullet points.
 """
 

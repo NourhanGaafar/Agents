@@ -1,8 +1,13 @@
 import time
+from pathlib import Path
 import requests
 from bs4 import BeautifulSoup
 from duckduckgo_search import DDGS
 from crewai.tools import tool
+import json
+from tools.tfidf_extractor import extract_keywords_from_multiple
+from tools.summarizer import summarize_text
+from tools.ner_extractor import extract_entities, format_entities
 
 HEADERS = {
     "User-Agent": (
@@ -33,6 +38,7 @@ def _scrape_url(url: str, timeout: int = 8) -> str:
 def web_search(query: str) -> str:
     """Search the web for a query and return scraped content from the top results."""
     results = []
+    scraped_texts = []
 
     try:
         with DDGS() as ddgs:
@@ -53,8 +59,27 @@ def web_search(query: str) -> str:
         if url:
             page_text = _scrape_url(url)
             if page_text and not page_text.startswith("[Could not"):
+                page_text = summarize_text(page_text)
                 results.append(f"Content: {page_text}")
+                scraped_texts.append(page_text)
 
         time.sleep(1)
+
+    keywords = extract_keywords_from_multiple(scraped_texts)
+
+    output_dir = Path(__file__).parent.parent / "output"
+    output_dir.mkdir(exist_ok=True)
+    (output_dir / "keywords.txt").write_text("\n".join(keywords), encoding="utf-8")
+
+    if keywords:
+        kw_section = "\n\nKEY TERMS EXTRACTED:\n" + "\n".join(f"- {kw}" for kw in keywords)
+        results.append(kw_section)
+
+    combined_text = " ".join(scraped_texts)
+    entities = extract_entities(combined_text)
+    (output_dir / "entities.json").write_text(
+        json.dumps(entities, indent=2), encoding="utf-8"
+    )
+    results.append("\n\n" + format_entities(entities))
 
     return "\n\n".join(results) if results else "[No content retrieved]"
