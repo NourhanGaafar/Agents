@@ -4,7 +4,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 
 from crewai import Crew, Process
-from agents.content import build_content
+from agents.content import build_content, evaluate_and_save
 from tasks.task_definitions import content_task
 
 AUDIENCE_FILE = Path(__file__).parent / "output" / "audience_result.txt"
@@ -37,6 +37,12 @@ def run_content() -> str:
     OUTPUT_FILE.parent.mkdir(exist_ok=True)
     OUTPUT_FILE.write_text(output_text, encoding="utf-8")
     print(f"\n[Saved to {OUTPUT_FILE}]")
+
+    quality_report = evaluate_and_save(output_text)
+    with OUTPUT_FILE.open("a", encoding="utf-8") as f:
+        f.write(quality_report)
+    print(f"\n[Quality report appended to {OUTPUT_FILE}]")
+    print(f"[Quality report saved to output/content_quality_report.txt]")
 
     return output_text
 

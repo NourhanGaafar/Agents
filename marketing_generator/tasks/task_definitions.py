@@ -1,13 +1,23 @@
 from crewai import Task
 from agents.researcher import build_researcher
-from agents.analyst import build_analyst
+from agents.analyst import build_analyst, prepare_context
 from agents.audience import build_audience
 from agents.content import build_content
 from agents.strategist import build_strategist
 
 
-def research_task(company_input: str, scraped_context: str = "") -> Task:
+def research_task(
+    company_input: str,
+    scraped_context: str = "",
+    memory_context: str = "",
+) -> Task:
     researcher = build_researcher()
+
+    memory_block = (
+        f"{memory_context}\n\n"
+        if memory_context
+        else ""
+    )
 
     context_block = (
         f"\n\nWEB RESEARCH (pre-scraped and summarized):\n{scraped_context}\n"
@@ -16,7 +26,7 @@ def research_task(company_input: str, scraped_context: str = "") -> Task:
     )
 
     description = f"""
-Research this product/company: {company_input}
+{memory_block}Research this product/company: {company_input}
 {context_block}
 Based on the web research above, extract and organize:
 1. Top 3 competitors (names only)
@@ -56,10 +66,16 @@ Recent News:
 def analyst_task(research_context: str) -> Task:
     analyst = build_analyst()
 
-    description = f"""
-You are given the following market research:
+    # Pre-classify research sentences before phi3 reasons over them.
+    # Saves output/classified_research.txt as a side-effect.
+    enriched_context = prepare_context(research_context)
 
-{research_context}
+    description = f"""
+The research below has been pre-classified into categories for your analysis.
+Use the labelled sections to guide your SWOT — competitor features map to Threats,
+market trends map to Opportunities, customer pain points map to Weaknesses.
+
+{enriched_context}
 
 Using ONLY this research, produce a structured analysis with these exact sections and labels:
 

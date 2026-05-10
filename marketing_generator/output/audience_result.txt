@@ -1,17 +1,17 @@
 PERSONA 1:
-- Name: Emily Turner
-- Age: 23
-- Profession: Graduate student in Computer Science, part of a hybrid study program at university level due to her time spent away from home for studies and research projects abroad.
-- Goals: Seeking efficient tools that integrate with various cloud services like Google Drive, Microsoft OneDrive, etc., specifically designed for academic collaboration within diverse courses such as artificial intelligence or data analytics; wants personalized learning paths optimized by AI to match her study patterns across time zones and university schedules.
-- Pain Points: Struggles with disjointed workflow caused by the use of multiple platforms without seamless integration, leading to inefficiency during group projects that require real-time collaboration; frustrated when tools do not offer customizable features for diverse coursework demands and deadlines.
-- Preferred Channels: Primarily uses LinkedIn for industry networking but engages with educational technology platforms on Twitter due to the active academic tech community, visits YouTube channels of influential educators in her field twice a week; prefers receiving targeted emails that inform about new productivity tools and updates relevant specifically to university students.
-- Buying Triggers: Seeks out products when presented with clear evidence through LinkedIn recommendations or Twitter mentions from peers on how the tool has enhanced their study patterns, efficiency in collaborative work; is willing to purchase after experiencing a live demo that showcases AI's personalization features and robust integration capabilities.
+- Name: Omar Al-Maktoum
+- Age: 32
+- Profession: Gym Manager at a local gym in Dubai
+- Goals: To offer comprehensive wellness programs that integrate technology and personalized fitness plans to attract more customers, especially targeting those interested in digital solutions for health monitoring.
+- Pain Points: Difficulty understanding new tech products which might intimidate less savvy senior citizens who are also part of his clientele base; finding reliable multilingual resources that cater specifically to the UAE's diverse population is challenging, limiting reach in non-English speaking demographics.
+- Preferred Channels: Local gym social media groups and Facebook for peer recommendations and sharing success stories from FitTrack Pro partnerships within schools; YouTube videos showcasing testimonials and user experiences of the fitness tool integrating with wearable technology, especially in an Arabic language format when available.
+- Buying Triggers: Successful implementation demonstrated by his gym peers using tech tools for personalized wellbeing programs coupled with positive feedback on social media channels about pilot test results from public schools.
 
 PERSONA 2:
-- Name: Rajiv Chaudhary
-- Age: 25
-- Profession: Undergraduate student, double major in Engineering (Mechanical) and Environmental Science at university; part of a study group for an international cooperative project on sustainable energy solutions with peers from different time zones.
-- Goals: Wishes to find tools that allow not just document sharing across various cloud services but also offer real-time collaborative platforms tailored specifically towards academic projects involving teams spread globally; requires AI assistance in managing study schedules and deadlines aligned with his university’s flexible semester calendar due to part-time work commitments.
-- Pain Points: Frustrated by the lack of seamless cross-platform integration when collaborating on international projects, leading to time zone conflicts; dissatisfied with generic AI personalization strategies that do not consider his complex schedule and diverse academic demands in mechanical engineering versus environmental science courses.
-- Preferred Channels: Engages frequently via Reddit for tech discussions within academia but often turns towards TikTok to discover the latest edutainment content; checks email daily from university’s marketing department with updates on tools that might fit his needs, especially those offering robust AI features and real-time collaboration.
-- Buying Triggers: Likely to invest in a new tool after seeing success stories within Reddit communities or through TikTok influencers who demonstrate how the product has revolutionized their academic workflow; purchases when offered an extended free trial with promised integration capabilities for various cloud services and enhanced AI personalization.
+- Name: Hiba Al-Saudi
+- Age: 45
+- Profession: School Administrator at a private school in Riyadh, interested in holistic development programs for students and staff alike post COVID recovery period; actively looks to introduce educational tools that blend physical health with mental wellbeing.
+- Goals: To integrate cutting-edge personalized fitness analytics into the school curriculum as part of a comprehensive approach towards student welfare, aiming at improving overall community engagement in maintaining and promoting better lifestyle choices among students while they are still under her guidance.
+- Pain Points: Limited resources for non-English speaking communities making it difficult to find inclusive wellness programs that resonate with all ethnicities within the Middle Eastern demographic; struggles finding dependable tech tools specifically tailored towards senior staff members who require additional support navigating personalized analytics.
+- Preferred Channels: Professional networks such as LinkedIn for sharing articles and success stories related to health integration in education, Twitter hashtags focused on holistic wellbeing initiatives post COVID recovery efforts; email newsletters providing updates about the latest product integrations from FitTrack Pro that align with her goals.
+- Buying Triggers: Evidence of long-term commitment and partnership success stories between schools, fitness brands like FitTrack Pro's in UAE public school pilot tests; special offers or educational discounts for bulk purchases targeting the student population she directly oversees.

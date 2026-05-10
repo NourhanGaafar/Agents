@@ -16,6 +16,9 @@ from tasks.task_definitions import (
     content_task,
     strategist_task,
 )
+from tools.confidence_scorer import generate_confidence_report
+from tools.memory_store import get_similar_runs, save_run, format_memory_context
+from export_pdf import export_strategy_pdf
 
 # ── Change this to test a different product ──────────────────────────────────
 COMPANY_INPUT = "a productivity app for university students"
@@ -43,9 +46,19 @@ def _save(filename: str, text: str) -> None:
 def run_pipeline() -> None:
     saved = {}
 
+    # ── Memory: surface past similar analyses ─────────────────────────────────
+    past_runs = get_similar_runs(COMPANY_INPUT)
+    memory_context = ""
+    if past_runs:
+        label = "analysis" if len(past_runs) == 1 else "analyses"
+        print(f"\n[Memory] Found {len(past_runs)} similar past {label} — injecting as context")
+        memory_context = format_memory_context(past_runs)
+    else:
+        print("\n[Memory] No similar past analyses found — starting fresh")
+
     # ── Agent 1: Researcher ───────────────────────────────────────────────────
     researcher = build_researcher()
-    r_task     = research_task(COMPANY_INPUT)
+    r_task     = research_task(COMPANY_INPUT, memory_context=memory_context)
     saved["research"] = _run([researcher], [r_task], "Agent 1 — Researcher")
     _save("research_result.txt", saved["research"])
 
@@ -91,6 +104,27 @@ def run_pipeline() -> None:
         size = path.stat().st_size if path.exists() else 0
         print(f"  ✓ {name:<12} → output/{filename}  ({size} bytes)")
     print("="*60 + "\n")
+
+    # ── Confidence scoring ────────────────────────────────────────────────────
+    confidence_report = generate_confidence_report()
+    print("\n" + "=" * 60)
+    print(confidence_report)
+    print("=" * 60 + "\n")
+
+    report_path = OUTPUT_DIR / "confidence_report.txt"
+    report_path.write_text(confidence_report, encoding="utf-8")
+    print(f"[Saved] {report_path}")
+
+    # ── Memory: persist this run ──────────────────────────────────────────────
+    import re as _re
+    m = _re.search(r"Overall Pipeline:\s+(\d+)/100", confidence_report)
+    overall_score = float(m.group(1)) if m else 0.0
+    save_run(COMPANY_INPUT, saved["research"], overall_score)
+    print(f"[Memory] Run saved to output/memory.db  (score: {overall_score}/100)")
+
+    # ── PDF export ────────────────────────────────────────────────────────────
+    pdf_path = export_strategy_pdf(COMPANY_INPUT)
+    print(f"[PDF]    Exported to {pdf_path}")
 
 
 if __name__ == "__main__":

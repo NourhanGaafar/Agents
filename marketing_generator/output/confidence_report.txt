@@ -1,0 +1,8 @@
+PIPELINE CONFIDENCE REPORT
+  Agent 1 Research:   60/100 - Medium
+  Agent 2 Analysis:  100/100 - High
+  Agent 3 Audience:  100/100 - High
+  Agent 4 Content:    20/100 - Low
+  Agent 5 Strategy:   20/100 - Low
+  --------------------------------------
+  Overall Pipeline:   60/100 - Medium

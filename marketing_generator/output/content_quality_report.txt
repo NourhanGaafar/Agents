@@ -1,0 +1,8 @@
+CONTENT QUALITY REPORT:
+  Sentiment:         6/12 pieces passed (threshold >= 0.20)
+  Avg Sentiment:     0.306 (scale -1.0 to 1.0)
+  Keyword Coverage:  0.0% (0 of 8 keywords present)
+  Keywords Found:    none
+  Missing Keywords:  speedtest, ookla, english, help, apps, windows, svenska, settings
+  Recommendation:    NEEDS REVISION — keyword coverage low, consider adding market terms
+  NOTE: Re-run Agent 4 or manually insert missing market keywords.
