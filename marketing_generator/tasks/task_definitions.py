@@ -68,7 +68,7 @@ def analyst_task(research_context: str) -> Task:
 
     # Pre-classify research sentences before phi3 reasons over them.
     # Saves output/classified_research.txt as a side-effect.
-    enriched_context = prepare_context(research_context)
+    enriched_context = prepare_context(research_context)[:600]
 
     description = f"""
 The research below has been pre-classified into categories for your analysis.
@@ -131,7 +131,7 @@ def audience_task(analyst_context: str) -> Task:
     description = f"""
 You are given the following market analysis:
 
-{analyst_context}
+{analyst_context[:600]}
 
 Using ONLY this analysis, create exactly 2 buyer personas for this product.
 Output them using these exact labels and format:
@@ -190,7 +190,7 @@ def content_task(audience_context: str) -> Task:
     description = f"""
 You are given these buyer personas:
 
-{audience_context}
+{audience_context[:600]}
 
 Write marketing content tailored to these personas. Use these exact section headers and format:
 
@@ -246,11 +246,19 @@ CAMPAIGN THEME:
     )
 
 
-def strategist_task(content_context: str) -> Task:
+def strategist_task(content_context: str, rag_context: str = "") -> Task:
     strategist = build_strategist()
 
+    rag_block = (
+        f"{rag_context}\n\n"
+        "Use the provided marketing frameworks and examples above to ground your "
+        "strategy in proven approaches.\n\n"
+        if rag_context
+        else ""
+    )
+
     description = f"""
-Marketing inputs:
+{rag_block}Marketing inputs:
 
 {content_context}
 

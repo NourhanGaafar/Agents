@@ -3,6 +3,8 @@ from crewai import Agent, LLM
 llm = LLM(
     model="ollama/phi3:latest",
     base_url="http://localhost:11434",
+    max_tokens=400,
+    timeout=600,
 )
 
 

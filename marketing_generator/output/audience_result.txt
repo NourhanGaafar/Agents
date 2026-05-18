@@ -1,17 +1,8 @@
 PERSONA 1:
-- Name: Omar Al-Maktoum
+- Name: Emily Johnson
 - Age: 32
-- Profession: Gym Manager at a local gym in Dubai
-- Goals: To offer comprehensive wellness programs that integrate technology and personalized fitness plans to attract more customers, especially targeting those interested in digital solutions for health monitoring.
-- Pain Points: Difficulty understanding new tech products which might intimidate less savvy senior citizens who are also part of his clientele base; finding reliable multilingual resources that cater specifically to the UAE's diverse population is challenging, limiting reach in non-English speaking demographics.
-- Preferred Channels: Local gym social media groups and Facebook for peer recommendations and sharing success stories from FitTrack Pro partnerships within schools; YouTube videos showcasing testimonials and user experiences of the fitness tool integrating with wearable technology, especially in an Arabic language format when available.
-- Buying Triggers: Successful implementation demonstrated by his gym peers using tech tools for personalized wellbeing programs coupled with positive feedback on social media channels about pilot test results from public schools.
-
-PERSONA 2:
-- Name: Hiba Al-Saudi
-- Age: 45
-- Profession: School Administrator at a private school in Riyadh, interested in holistic development programs for students and staff alike post COVID recovery period; actively looks to introduce educational tools that blend physical health with mental wellbeing.
-- Goals: To integrate cutting-edge personalized fitness analytics into the school curriculum as part of a comprehensive approach towards student welfare, aiming at improving overall community engagement in maintaining and promoting better lifestyle choices among students while they are still under her guidance.
-- Pain Points: Limited resources for non-English speaking communities making it difficult to find inclusive wellness programs that resonate with all ethnicities within the Middle Eastern demographic; struggles finding dependable tech tools specifically tailored towards senior staff members who require additional support navigating personalized analytics.
-- Preferred Channels: Professional networks such as LinkedIn for sharing articles and success stories related to health integration in education, Twitter hashtags focused on holistic wellbeing initiatives post COVID recovery efforts; email newsletters providing updates about the latest product integrations from FitTrack Pro that align with her goals.
-- Buying Triggers: Evidence of long-term commitment and partnership success stories between schools, fitness brands like FitTrack Pro's in UAE public school pilot tests; special offers or educational discounts for bulk purchases targeting the student population she directly oversees.
+- Profession: Graphic Designer (work from home)
+- Goals: To find an ergonomic, aesthetically pleasing gadget that enhances her creativity without compromising on environmental values. She seeks to use customizable features for personalized product appeal and wants the latest technology with fast processing speeds because she frequently uses design software which requires quick computing power;
+- Pain Points: Limited color options make it hard for Emily to differentiate or find a gadget that stands out as unique in her environmentally conscious yet trendy lifestyle. She also feels the product could be more sustainable and customizable, reflecting personal style better while being eco-friendly;
+- Preferred Channels: Instagram (for visual appeal), YouTube (to watch reviews by other designers) & Email newsletters for detailed specs because she likes to get comprehensive information before purchasing. Emily also joins Facebook groups where sustainability in electronics is discussed, and often gets inspired or finds out about products like our own;
+- Buying Triggers: Attending a webinar on environmental impact of electronics versus their performance boosts her interest when she sees gadgets align

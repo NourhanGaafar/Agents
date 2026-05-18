@@ -1,0 +1,53 @@
+MARKETING FRAMEWORKS REFERENCE GUIDE
+
+AIDA FRAMEWORK
+The AIDA model is one of the most widely used frameworks in advertising and marketing communications. It describes the four stages a consumer goes through before making a purchase decision.
+
+Attention: The first stage is capturing the audience's attention. This is achieved through bold headlines, striking visuals, provocative questions, or surprising statistics. In digital marketing, attention is captured within the first 3 seconds. For student-focused products, attention is best gained through relatable pain points such as missing deadlines, juggling multiple assignments, or feeling overwhelmed.
+
+Interest: Once attention is captured, marketers must build genuine interest by presenting relevant information. This means connecting features to the audience's specific situation. For university students, interest is built by demonstrating how the product saves time, reduces cognitive load, or integrates with tools they already use like Google Docs or Notion.
+
+Desire: Interest must be transformed into desire by making the product feel personally essential. Testimonials from peers, before-and-after scenarios, and social proof are powerful here. Students respond strongly to seeing other students succeed using the product. Free trials and freemium tiers are highly effective at this stage.
+
+Action: The final stage drives the audience to take a specific action — sign up, download, purchase, or share. Clear calls-to-action (CTAs), urgency triggers like limited-time discounts, and frictionless sign-up flows are critical. For students, institutional email sign-up and one-click social login dramatically increase conversion.
+
+SOSTAC FRAMEWORK
+SOSTAC is a comprehensive planning framework covering all phases of a marketing strategy.
+
+Situation Analysis: Where are we now? This involves auditing the current market position, competitor landscape, customer insights, and internal capabilities. Use SWOT analysis and customer surveys at this stage.
+
+Objectives: Where do we want to be? Objectives must be SMART — Specific, Measurable, Achievable, Relevant, and Time-bound. Example: Acquire 5,000 student users within 90 days of launch at a cost per acquisition under $5.
+
+Strategy: How do we get there broadly? This covers segmentation (which student segments to target), targeting (prioritizing by institution size and academic pressure), and positioning (affordable, distraction-free, designed for students).
+
+Tactics: The specific marketing activities — content marketing on TikTok, university ambassador programs, Reddit community engagement, email campaigns to institutional addresses.
+
+Actions: Who does what, by when, with what budget? Assign ownership, set deadlines, and allocate spend across channels.
+
+Control: How do we measure success? KPIs include weekly active users, churn rate, referral rate, and net promoter score. Review metrics bi-weekly and adjust tactics accordingly.
+
+4PS MARKETING MIX
+Product: The core offering must solve a genuine student pain point. Key considerations are simplicity, mobile optimization, offline capability, and integration with academic tools. Features should be stripped down to the minimum viable set.
+
+Price: Students are highly price-sensitive. Freemium with premium upgrade ($3-8/month with student verification) outperforms paid-only models. Annual billing with a discount reduces churn. Competitor pricing benchmarking is essential.
+
+Place: Distribution should be where students already are — app stores, university software portals, GitHub Student Pack, and the Canva/Notion student marketplaces. Campus IT partnerships enable institutional deployment.
+
+Promotion: Peer-to-peer referral programs outperform paid ads for student audiences. Campus ambassador networks, Reddit, Discord servers, and study group communities drive organic growth. Content marketing (study tips, productivity guides) builds authority before pitching the product.
+
+STP MODEL
+Segmentation: Divide the market by academic level (undergraduate vs graduate), subject area (STEM vs humanities), study style (collaborative vs solo), and technology adoption (early adopters vs mainstream). Behavioral segmentation by pain point intensity is most predictive of conversion.
+
+Targeting: Focus on early adopters in competitive degree programs (engineering, medicine, business) who feel the most academic pressure and are most motivated to pay for a solution. Secondary target: international students who need additional organizational support.
+
+Positioning: Position against general tools (Notion, Google Docs) as the purpose-built academic companion. Positioning statement: "The only productivity app designed specifically for how university students actually study, collaborate, and manage deadlines."
+
+CUSTOMER JOURNEY MAPPING
+Awareness: Student discovers product via TikTok, Reddit thread, or peer recommendation during exam stress.
+Consideration: Visits landing page, compares to existing tools, reads reviews on Product Hunt or app stores.
+Decision: Signs up for free tier during a high-stress period (exam week, assignment crunch).
+Retention: Daily use during academic term; churns during summer break unless team features create stickiness.
+Advocacy: Recommends to study group; shares on social media; writes app store review.
+
+BLUE OCEAN STRATEGY
+Blue Ocean Strategy involves creating uncontested market space rather than competing in an existing space. For student productivity apps, the red ocean is general note-taking and task management. The blue ocean is the intersection of academic workflow management, peer collaboration, and AI-assisted study — a space few competitors have fully occupied. Key moves: eliminate complexity features that students never use, reduce price friction with institutional licensing, raise the bar on mobile experience, and create entirely new features around deadline synchronization with university LMS systems like Canvas and Blackboard.

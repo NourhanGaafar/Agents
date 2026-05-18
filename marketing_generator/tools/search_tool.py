@@ -1,13 +1,16 @@
+import json
 import time
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+
 import requests
 from bs4 import BeautifulSoup
-from duckduckgo_search import DDGS
 from crewai.tools import tool
-import json
-from tools.tfidf_extractor import extract_keywords_from_multiple
-from tools.summarizer import summarize_text
+from duckduckgo_search import DDGS
+
 from tools.ner_extractor import extract_entities, format_entities
+from tools.summarizer import summarize_text
+from tools.tfidf_extractor import extract_keywords_from_multiple
 
 HEADERS = {
     "User-Agent": (
@@ -65,18 +68,34 @@ def web_search(query: str) -> str:
 
         time.sleep(1)
 
-    keywords = extract_keywords_from_multiple(scraped_texts)
-
     output_dir = Path(__file__).parent.parent / "output"
     output_dir.mkdir(exist_ok=True)
+
+    # ── Parallel NLP: TF-IDF keywords + spaCy NER run simultaneously ──────────
+    combined_text = " ".join(scraped_texts)
+    keywords, entities = [], {}
+
+    if scraped_texts:
+        t_nlp = time.time()
+        try:
+            with ThreadPoolExecutor(max_workers=2) as executor:
+                future_kw  = executor.submit(extract_keywords_from_multiple, scraped_texts)
+                future_ent = executor.submit(extract_entities, combined_text)
+                keywords   = future_kw.result()
+                entities   = future_ent.result()
+            print(f"[NLP] Preprocessing completed in {time.time() - t_nlp:.1f}s")
+        except Exception as exc:
+            print(f"[NLP] Parallel execution failed, falling back to sequential: {exc}")
+            keywords = extract_keywords_from_multiple(scraped_texts)
+            entities = extract_entities(combined_text)
+    # ─────────────────────────────────────────────────────────────────────────
+
     (output_dir / "keywords.txt").write_text("\n".join(keywords), encoding="utf-8")
 
     if keywords:
         kw_section = "\n\nKEY TERMS EXTRACTED:\n" + "\n".join(f"- {kw}" for kw in keywords)
         results.append(kw_section)
 
-    combined_text = " ".join(scraped_texts)
-    entities = extract_entities(combined_text)
     (output_dir / "entities.json").write_text(
         json.dumps(entities, indent=2), encoding="utf-8"
     )
